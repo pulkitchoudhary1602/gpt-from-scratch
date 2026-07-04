@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+
+# Checkpoints — too large for GitHub
+checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# W&B logs
+wandb/
+
+# Data — auto downloaded
+data/input.txt
